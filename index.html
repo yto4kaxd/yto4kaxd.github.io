@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#171717" name="theme-color"/>
+<meta content="Владимир Османов — комплексное развитие бизнеса: маркетинг, продажи, персонал и полное управление." name="description"/>
+<title>Владимир Османов — развитие и управление бизнесом</title>
+<style>
+    :root { --bg:#171717; --panel:#212121; --panel2:#252525; --line:#44403a; --muted:#aaa8a3; --white:#f6f3ec; --gold:#d6ac65; --gold-light:#f5d69b; --gold-dark:#987342; --draft:#f5ca75; --max:1120px; }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0; font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--white)}
+    ::selection{background:var(--gold);color:#151515}
+    a{color:inherit; text-decoration:none}
+    a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+    .wrap{width:min(var(--max), calc(100% - 48px));margin:0 auto}
+    .gold{color:var(--gold-light)}
+    .site-header{border-bottom:1px solid #ffffff18;background:#171717ed;position:sticky;z-index:20;top:0;backdrop-filter:blur(12px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;min-height:76px;gap:32px}
+    .brand{font: 22px/1.1 Georgia,"Times New Roman",serif;letter-spacing:.04em;color:var(--gold-light);white-space:nowrap}
+    .nav-links{display:flex;align-items:center;flex-wrap:wrap;gap:28px;font-size:13px;color:#ddd9d1;letter-spacing:.02em}
+    .nav-links a:hover{color:var(--gold-light)}
+    .nav-cta{border:1px solid var(--gold-dark);padding:9px 16px;color:var(--gold-light)!important}
+    .header-contact{display:flex;align-items:center;gap:14px;white-space:nowrap}
+    .header-phone{font-size:15px;font-weight:700;color:var(--gold-light);font-variant-numeric:tabular-nums}
+    .header-phone:hover{color:#fff}
+    .header-message{padding:9px 13px;border:1px solid var(--gold-dark);font-size:13px;color:var(--gold-light);font-weight:600}
+    .header-message:hover{background:#3b3023}
+    .quick-contact{display:none}
+    #contacts{scroll-margin-top:100px}
+    .hero{position:relative;overflow:hidden;min-height:625px;border-bottom:1px solid #ffffff1b;background:radial-gradient(circle at 93% 20%, #3b3023a8 0%,transparent 38%),linear-gradient(120deg,#202020,#181818 64%)}
+    .hero:after{content:"";position:absolute;right:-112px;top:-175px;width:220px;height:850px;transform:rotate(38deg);border-left:2px solid var(--gold-light);background:linear-gradient(90deg,transparent 0, #9d783e 75%,#e6bb74 100%);opacity:.85;pointer-events:none}
+    .hero:before{content:"";position:absolute;right:12%;bottom:-210px;width:480px;height:480px;border:1px solid #d6ac6525;transform:rotate(45deg);pointer-events:none}
+    .hero-content{position:relative;z-index:1;padding:109px 0 106px;max-width:830px}
+    .eyebrow{font-size:12px;letter-spacing:.24em;font-weight:700;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:30px}
+    .eyebrow:before{content:"";width:40px;height:1px;background:var(--gold)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:normal clamp(44px,7.4vw,82px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin-bottom:26px;max-width:810px}
+    .hero-desc{font-size:20px;color:#d7d3cb;max-width:650px;line-height:1.62;margin:0 0 34px}
+    .actions{display:flex;flex-wrap:wrap;gap:14px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;font-size:14px;font-weight:700;letter-spacing:.015em;min-height:50px;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(125deg,#b88a47,#f0c981);color:#181818}
+    .btn-outline{border:1px solid #8c784f;color:#f0dec0}
+    .fine{margin-top:32px;color:var(--muted);font-size:13px}
+    .section{padding:100px 0}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:42px}
+    .section-kicker{color:var(--gold);text-transform:uppercase;font-size:12px;letter-spacing:.24em;font-weight:700;margin-bottom:15px}
+    h2{font:normal clamp(34px,4.5vw,50px)/1.15 Georgia,"Times New Roman",serif;margin-bottom:0}
+    .section-note{color:var(--muted);max-width:360px;font-size:14px;margin:0}
+    .rule{border-top:1px solid #ffffff1b}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .service{position:relative;min-height:268px;background:linear-gradient(140deg,#282725,#1f1f1e);border:1px solid #565044;padding:31px 29px 30px;overflow:hidden}
+    .service:after{content:"";height:2px;position:absolute;left:29px;right:29px;bottom:0;background:linear-gradient(90deg,#d9ab64,#5c4930)}
+    .service-num{font:26px/1 Georgia,serif;color:var(--gold);margin-bottom:32px}
+    .service h3{font:normal 23px/1.2 Georgia,serif;margin-bottom:16px}
+    .service p{font-size:14px;line-height:1.7;color:#c8c3ba;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+    .step{border-top:1px solid var(--gold-dark);padding-top:24px}
+    .step .number{font:38px/1 Georgia,serif;color:var(--gold-light);margin-bottom:25px}
+    .step h3{font-size:18px;margin-bottom:12px;font-weight:600}
+    .step p{color:var(--muted);font-size:14px;margin:0}
+    .process-section{background:#1b1b1b}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .project{background:var(--panel);border:1px solid #ffffff24;padding:37px;min-width:0;position:relative;overflow:hidden}
+    .project:before{content:"";width:62px;height:3px;background:linear-gradient(90deg,var(--gold-dark),var(--gold-light));position:absolute;top:0;left:37px}
+    .project-type{color:var(--gold);text-transform:uppercase;font-size:11px;letter-spacing:.15em;margin:0 0 16px}
+    .project h3{font:normal 31px/1.15 Georgia,serif;margin-bottom:14px}
+    .project .description{color:#d0ccc4;min-height:87px;font-size:14px}
+    .project-label{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);margin:25px 0 12px}
+    .project ul{padding-left:18px;margin:0;color:#d4cfc5;font-size:14px;line-height:1.7}
+    .project li{padding-left:4px;margin-bottom:7px}
+    .project li::marker{color:var(--gold)}
+    .draft-field{border:1px dashed #d5ad68;background:#533c1f33;padding:13px 15px;margin-top:19px;color:#f0d8b1;font-size:13px}
+    .draft-field strong{display:block;color:#f8ce7e;font-size:11px;letter-spacing:.10em;text-transform:uppercase;margin-bottom:4px}
+    .footnote{font-size:12px;color:var(--muted);margin:21px 0 0}
+    .contacts{display:grid;grid-template-columns:1.25fr 1fr;gap:80px;align-items:start}
+    .contact-lead{color:#d1cdc6;font-size:17px;margin:23px 0 28px;max-width:550px}
+    .contact-panel{border:1px solid #746046;background:#222120;padding:30px;position:relative;overflow:hidden}
+    .contact-panel:after{content:"";position:absolute;right:-30px;bottom:-63px;width:92px;height:180px;transform:rotate(42deg);background:linear-gradient(90deg,#8b6736,#ebc380);opacity:.7;pointer-events:none}
+    .contact-row{display:flex;flex-direction:column;gap:3px;margin-bottom:25px}
+    .contact-row:last-child{margin-bottom:0}
+    .contact-label{color:var(--gold);text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.16em}
+    .contact-value{font-size:20px;color:#f4ecdb;word-wrap:break-word}
+    .contact-value:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+    .contact-muted{font-size:13px;color:var(--muted);margin-top:3px}
+    .footer{border-top:1px solid #ffffff18;padding:32px 0 39px;color:#99958f;font-size:13px}
+    .foot-flex{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    .footer .sig{color:var(--gold-light);font:18px Georgia,serif}
+    @media(max-width:850px){.nav-links{gap:14px}.services,.steps{grid-template-columns:1fr}.service{min-height:auto}.services{gap:12px}.service-num{margin-bottom:14px}.projects{grid-template-columns:1fr}.project .description{min-height:0}.steps{gap:26px}.contacts{grid-template-columns:1fr;gap:28px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 34px)}.nav{min-height:66px}.nav-links{gap:12px;font-size:12px}.nav-links a:nth-child(2),.nav-links a:nth-child(3){display:none}.nav-cta{padding:8px}.brand{font-size:18px}.hero{min-height:unset}.hero:after{right:-142px;opacity:.6}.hero-content{padding:74px 0 87px}.hero-desc{font-size:17px}.section{padding:65px 0}.section-head{display:block}.section-note{margin-top:17px}.project{padding:28px}.project:before{left:28px}.contact-panel{padding:24px}.foot-flex{flex-direction:column;align-items:flex-start}.btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  
+    .service-price{margin-top:20px!important;color:var(--gold-light)!important;font-weight:700;font-size:17px!important}
+    .service-featured{border-color:#c5a06b;background:linear-gradient(145deg,#383023,#211f1b)}
+    .service-tag{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#181818;background:var(--gold-light);padding:3px 8px;margin-bottom:12px}
+    .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:24px 0}
+    .metric{border:1px solid #897049;background:#302a22;padding:14px 12px}
+    .metric strong{display:block;color:var(--gold-light);font-size:25px;line-height:1.2;font-family:Georgia,serif;font-weight:400}
+    .metric span{display:block;color:#d1cbc0;font-size:11px;margin-top:7px}
+    .period{color:#aca499;font-size:13px;margin:0 0 16px}
+    @media(max-width:1100px){.nav{gap:15px}.nav-links{gap:14px}.header-contact{gap:10px}.header-phone{font-size:13px}.header-message{font-size:12px;padding:8px}}
+    @media(max-width:900px){.nav-links a:not(.nav-cta){display:none}}
+    @media(max-width:650px){
+      .nav{display:grid;grid-template-columns:1fr auto;row-gap:6px;padding:9px 0;min-height:unset}
+      .brand{font-size:17px;grid-column:1;grid-row:1}
+      .nav-links{grid-column:2;grid-row:1}
+      .nav-cta{padding:5px 8px;font-size:11px}
+      .header-contact{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;gap:12px;padding-top:4px;border-top:1px solid #ffffff1b}
+      .header-phone{font-size:16px}
+      .header-message{padding:5px 12px}
+      #contacts{scroll-margin-top:115px}
+      .quick-contact{display:flex;position:fixed;z-index:21;right:16px;bottom:max(16px, env(safe-area-inset-bottom));background:linear-gradient(125deg,#b88a47,#f0c981);color:#181818;padding:12px 17px;min-height:46px;align-items:center;justify-content:center;font-weight:700;font-size:14px;box-shadow:0 6px 25px #0009}
+      .footer{padding-bottom:90px}
+    }
+    @media(max-width:450px){.metrics{grid-template-columns:1fr 1fr}.metric strong{font-size:22px}}
+
+    .contact-priority-note{margin:14px 0 0;color:#bcb4a8;font-size:14px;line-height:1.55}
+    .contact-row-primary{padding-bottom:20px;border-bottom:1px solid #ffffff20}
+    .messenger-options{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 5px}
+    .messenger-option{display:inline-flex;align-items:center;justify-content:center;min-width:110px;padding:10px 16px;border:1px solid #9e7f50;color:#ead3a7;background:#342c23;font-size:14px;font-weight:700}
+    a.messenger-option:hover, a.messenger-option:focus-visible{background:#493925;color:#fff2d8;border-color:#d6ac65}
+    .contact-backup-link{color:#b6afa4;text-decoration:underline;text-decoration-color:#78694f;text-underline-offset:4px;font-size:15px;width:fit-content}
+    .contact-backup-link:hover{color:#f5d69b}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap nav">
+<a aria-label="На главную" class="brand" href="#home">ВЛАДИМИР ОСМАНОВ</a>
+<nav aria-label="Главное меню" class="nav-links">
+<a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#approach">Как работаю</a><a class="nav-cta" href="#contacts">Контакты</a>
+</nav>
+<div aria-label="Быстрая связь" class="header-contact">
+<a aria-label="Позвонить: плюс семь девятьсот шестьдесят пять четыреста двадцать два пятнадцать шестьдесят девять" class="header-phone" href="tel:+79654221569">+7 (965) 422-15-69</a>
+<a class="header-message" href="tel:+79654221569">Позвонить</a>
+</div>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-content">
+<div class="eyebrow">Маркетинг · Продажи · Управление</div>
+<h1>Развитие бизнеса <span class="gold">под ключ</span></h1>
+<p class="hero-desc">Помогаю владельцам кафе, точек быстрого питания, развлекательных центров и других сервисных предприятий навести порядок в работе, увеличить эффективность и выстроить управление.</p>
+<div class="actions"><a class="btn btn-primary" href="tel:+79654221569">Позвонить сейчас</a><a class="btn btn-outline" href="#contacts">Другие способы связи</a></div>
+<p class="fine">Владимир Османов · Подольск, Московская область</p>
+</div>
+</section>
+<section class="section" id="services">
+<div class="wrap">
+<div class="section-head"><div><div class="section-kicker">01 / Что я делаю</div><h2>Мои услуги</h2></div><p class="section-note">Не предлагаю универсальную схему для всех. Объём работы и условия определяем после знакомства с бизнесом.</p></div>
+<div class="services">
+<article class="service"><div class="service-num">01</div><h3>Продажи и маркетинг</h3><p>Анализ продаж и аудитории, пересмотр предложений и цен, акции, работа с рекламой, привлечение новых и возвращение постоянных клиентов.</p><p class="service-price">От 45 000 ₽ / месяц</p></article>
+<article class="service service-featured"><div class="service-tag">Интенсивный формат · 30 дней</div><div class="service-num">02</div><h3>Экспресс-развитие бизнеса</h3><p>За один месяц выявляю слабые места и параллельно внедряю согласованные улучшения в ассортименте, ценах, сервисе, продажах, маркетинге и работе персонала. В конце — перечень выполненных изменений и оценка результата.</p><p class="service-price">От 70 000 ₽ / проект</p></article>
+<article class="service"><div class="service-num">03</div><h3>Полное управление бизнесом</h3><p>Подбор и обучение команды, организация процессов, финансовый контроль, качество сервиса, продажи и развитие предприятия. Личное участие и регулярная отчётность.</p><p class="service-price">Фиксированная оплата + согласованный бонус за результат</p></article>
+</div>
+</div>
+</section>
+<section class="section process-section rule" id="approach">
+<div class="wrap">
+<div class="section-head"><div><div class="section-kicker">02 / Формат сотрудничества</div><h2>Как строится работа</h2></div></div>
+<div class="steps">
+<article class="step"><div class="number">01</div><h3>Разбираюсь в ситуации</h3><p>Изучаю, как бизнес работает сейчас: продажи, персонал, финансы, загрузка, слабые места и возможности для роста.</p></article>
+<article class="step"><div class="number">02</div><h3>Внедряю изменения</h3><p>Налаживаю процессы, внедряю понятный контроль, выстраиваю работу команды. На этом этапе могу активно работать на месте.</p></article>
+<article class="step"><div class="number">03</div><h3>Продолжаю управлять</h3><p>Когда процессы стабилизированы, перехожу преимущественно к удалённому управлению: контролирую результаты и лично подключаюсь к важным ситуациям.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="projects">
+<div class="wrap">
+<div class="section-head"><div><div class="section-kicker">03 / Практический опыт</div><h2>Проекты</h2></div><p class="section-note">Два формата работы: системное управление площадкой и интенсивные изменения в действующем бизнесе.</p></div>
+<div class="projects">
+<article class="project">
+<p class="project-type">Системное управление · VR-арена · Подольск</p>
+<h3>Warpoint</h3>
+<p class="period">Март 2025 — май 2026</p>
+<p class="description">Развитие развлекательного центра с акцентом на сильную команду, продажи и повторные посещения.</p>
+<div class="metrics"><div class="metric"><strong>700 тыс. → 1,9 млн ₽</strong><span>Месячная выручка: от стартового уровня до пикового</span></div><div class="metric"><strong>×2,7</strong><span>Отношение пиковой месячной выручки к исходной</span></div></div>
+<p class="project-label">Что было сделано</p>
+<ul>
+<li>Подбор и обучение администраторов продажам, презентации услуг и работе с гостями</li>
+<li>Повышение уровня сервиса, работа с отзывами и разрешение конфликтов</li>
+<li>Пересмотр цен и предложений, развитие повторных посещений</li>
+<li>Партнёрские мероприятия и турниры для привлечения новой аудитории</li>
+</ul>
+<p class="project-label">Признание качества</p><p class="description">Площадка получила отметку Яндекса «Хорошее место — 2025».</p>
+</article>
+<article class="project">
+<p class="project-type">Экспресс-развитие · Быстрое питание · Подольск</p>
+<h3>Шаурма «Маяк»</h3>
+<p class="period">Октябрь 2026 · первый месяц сотрудничества</p>
+<p class="description">Месяц комплексного обновления действующей точки быстрого питания: ассортимент, цены, представление меню и акции.</p>
+<div class="metrics"><div class="metric"><strong>1,35 млн ₽</strong><span>Месячная выручка по итогам октября</span></div><div class="metric"><strong>+200 000 ₽ · +17,4%</strong><span>Рост месячной выручки: с 1,15 млн ₽ до 1,35 млн ₽</span></div></div>
+<p class="project-label">Что было сделано</p>
+<ul>
+<li>Анализ ассортимента и корректировка ценовой политики</li>
+<li>Разработка оформления меню для экранов и материалов на точке</li>
+<li>Запуск и обновление специальных предложений</li>
+<li>Проработка механизмов возврата клиентов и программы лояльности</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="section rule" id="contacts">
+<div class="wrap contacts">
+<div><div class="section-kicker">04 / Связаться</div><h2>Обсудим задачу <span class="gold">вашего бизнеса</span></h2><p class="contact-lead">Расскажите, какая у вас точка, что сейчас работает не так, как хотелось бы, и какого результата вы хотите добиться. Определим, чем могу быть полезен.</p><a class="btn btn-primary" href="tel:+79654221569">Позвонить: +7 (965) 422-15-69</a><p class="contact-priority-note">Можно также написать в Telegram или MAX. WhatsApp — запасной способ связи.</p></div>
+<div class="contact-panel"><div class="contact-row contact-row-primary"><span class="contact-label">Основной контакт — телефон</span><a class="contact-value" href="tel:+79654221569">+7 (965) 422-15-69</a><span class="contact-muted">Нажмите на номер, чтобы позвонить</span></div><div class="contact-row"><span class="contact-label">Написать мне</span><div class="messenger-options"><a class="messenger-option" href="https://t.me/OsmYt4" target="_blank" rel="noopener noreferrer" aria-label="Написать Владимиру в Telegram">Telegram</a><a class="messenger-option" href="https://max.ru/u/f9LHodD0cOJZSaUtUttDUCJZsMxP9w-YubF3KA2OsrSHwa-Qr3YEAoFdCr4" target="_blank" rel="noopener noreferrer" aria-label="Написать Владимиру в MAX">MAX</a></div><span class="contact-muted">Выберите удобный мессенджер — Telegram или MAX.</span></div><div class="contact-row contact-row-backup"><span class="contact-label">Запасной вариант</span><a class="contact-backup-link" href="https://wa.me/79654221569" rel="noopener noreferrer" target="_blank">WhatsApp</a></div></div>
+</div>
+</section>
+</main>
+<a aria-label="Позвонить Владимиру Османову" class="quick-contact" href="tel:+79654221569">Позвонить</a>
+<footer class="footer"><div class="wrap foot-flex"><span class="sig">Владимир Османов</span><span>Комплексное развитие бизнеса: маркетинг, продажи и управление.</span></div></footer>
+</body>
+</html>
